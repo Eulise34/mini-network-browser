@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     background: rgba(0, 0, 0, 0.664);
+}
+
+
+
+img{
+    height: 150px;
+    border-radius: 50% 0%  ;
+}
+
+.peri{
+    position: relative;
+    left: 43%;
+    top: 2rem;
+    border: 1px black solid;
+    background: black;
+    border-radius: 5px;
+    height: 640px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+   padding: 2.2% 0;
+gap: 12px;
+
+
+}
+
+.letra{
+    display:flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.nave{
+    text-align: center;
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.nombre{
+    font-size: 2.2rem;
+    color: white;
+}
+
+.estado{
+    font-size: 1.3rem;
+    color: rgb(0, 211, 0);
+}
+
+
+.descripcion{
+ position: relative;
+ top: 5px;
+    font-size: 1.2rem;
+    color: gray;
+}
+
+
+a{
+    text-decoration: none;
+    color: white;
+    border: 1px gray solid;
+    border-radius: 5px;
+    
+   background: rgba(128, 128, 128, 0.705);
+   padding: 6.2px;
+    width: 13rem;
+
+}
+
+
+a:hover{
+    background: rgb(1, 201, 1);
+    border-color: rgb(1, 201, 1);
+}
